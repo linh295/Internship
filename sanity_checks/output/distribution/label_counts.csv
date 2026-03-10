@@ -1,0 +1,3 @@
+split,label_str,sequences
+train,FAKE,2
+val,REAL,1

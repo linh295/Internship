@@ -1,0 +1,18 @@
+[run_all]
+dataset_root = "FaceForensics++_C23 2"
+metadata_csv = "FaceForensics++_C23 2/csv/FF++_Metadata_Shuffled.csv"
+artifact_dir = "artifacts"
+
+min_frames = 16
+train_ratio = 0.7
+val_ratio = 0.15
+test_ratio = 0.15
+seed = 42
+
+sequence_length = 8
+stride = 2
+max_seq_per_video = 8
+max_videos = 0
+resize_width = 224
+resize_height = 224
+face_align = true
